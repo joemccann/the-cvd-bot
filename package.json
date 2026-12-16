@@ -9,7 +9,7 @@
     "test": "node test/"
   },
   "dependencies": {
-    "cheerio": "^1.0.0-rc.3",
+    "cheerio": "^1.2.0",
     "common-tags": "^1.8.0",
     "country-flag-emoji": "^1.0.3",
     "node-fetch": "^2.6.7",
